@@ -1,0 +1,40 @@
+# Wazuh logs and exports
+alerts.json
+alerts.log
+*.jsonl
+*.log
+*.log.*
+ossec-alerts-*
+*.evtx
+
+# Local databases and SQLite journals
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Secrets, environment files, credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*webhook*
+*credentials*
+*secret*
+
+# Local temporary, backup and editor files
+*.bak
+*.tmp
+*~
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Screenshots should be manually reviewed before committing.
