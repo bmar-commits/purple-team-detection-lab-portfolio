@@ -2,7 +2,7 @@
 
 **Status:** Initial lab implementation complete · **Environment:** Isolated homelab · **Focus:** Windows telemetry, detection engineering, event correlation, and incident investigation
 
-> **Privacy note:** This repository uses generic host labels and omits real IP addresses, personal domains, account names, credentials, and webhook URLs. A sanitized, reconstructed correlator and synthetic test data are included. Original screenshots and raw logs are omitted from this public edition.
+> **Privacy note:** This repository uses generic host labels and omits real IP addresses, personal domains, account names, credentials, and webhook URLs. A sanitized, reconstructed correlator and synthetic test data are included. One cropped screenshot is included; other original screenshots and raw logs are omitted from this public edition.
 
 ## Overview
 
@@ -90,7 +90,11 @@ A sanitized example and investigation notes are available in [docs/incident-repo
 
 ## Evidence summary
 
-Wazuh custom detections 100204 and 100206 were observed, and PowerShell Script Block Logging was enabled on the test endpoint. Original screenshots are retained privately; the measured journal and SQLite outcomes are documented above.
+Wazuh custom detections 100204 and 100206 were observed, and PowerShell Script Block Logging was enabled on the test endpoint. The measured journal and SQLite outcomes are documented above.
+
+![Wazuh events for custom rules 100204 and 100206 on WS-001](screenshots/wazuh-detection-pair.png)
+
+This image is cropped to the relevant rows and rendered in black and white. Other original screenshots are retained privately.
 
 ## Operational design and limitations
 
@@ -120,6 +124,7 @@ Wazuh custom detections 100204 and 100206 were observed, and PowerShell Script B
 - `tests/synthetic_alerts.txt` and `tests/README.md` — invented example events and duplicate-suppression test instructions
 - `detections/README.md` — the six rule IDs, event sources, and the rationale for withholding unreviewed XML
 - `docs/incident-report.md` — sanitized example investigation
+- `screenshots/wazuh-detection-pair.png` — cropped Wazuh event view of the two correlated rules
 - `.gitignore` — safeguards against accidental inclusion of local logs, databases, and secrets
 
 **Not included:** an original export of the production correlator, raw custom-rule XML, or unredacted screenshots. The Python example was reconstructed from the tested lab workflow and should not be assumed byte-for-byte identical to the deployed file. This repository documents a completed **local lab**, not a turnkey deployment package.
