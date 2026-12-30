@@ -8,6 +8,8 @@
 
 I built a small Purple Team lab to simulate suspicious Windows activity and verify that my monitoring system could detect it. The project extends a Wazuh security monitoring homelab with custom detection rules and a Python incident correlator.
 
+I deployed and tested the correlation script; I am not presenting it as code I wrote from scratch.
+
 Rather than treating every alert as an independent incident, the correlator combines two related observations on the **same Wazuh agent** within **60 seconds**:
 
 1. A PowerShell script block decoding Base64 content and executing it dynamically.
